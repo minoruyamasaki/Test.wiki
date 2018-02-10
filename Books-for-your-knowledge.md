@@ -1,0 +1,1 @@
+[Amazon Book list (Published and shared)](https://www.amazon.co.jp/gp/registry/wishlist/2RP02KE9UR6R6/ref=cm_sw_em_r_z_g__wb)
